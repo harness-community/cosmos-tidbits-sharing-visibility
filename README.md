@@ -15,7 +15,7 @@
 Sharing & Visibility in Cosmos — covering three layers:
 
 1. **Session visibility** — Shared (org-wide) vs Private (lock badge). Control who can see the conversation.
-2. **Expert visibility** — Private, specific teammates, Spaces, or the entire Organization. Control who can launch the agent.
+2. **Expert visibility** — Private (just you) or Organization (everyone), plus a Share dialog to invite specific teammates. Control who can launch the agent.
 3. **Spaces** — Scoped team contexts that group Experts, Environments, Sessions, and Secrets for a specific team or workstream.
 
 ---
@@ -43,7 +43,41 @@ Sharing & Visibility in Cosmos — covering three layers:
 
 ---
 
-## Step 1 — Understand Session Visibility
+## Step 1 — Configure Expert Visibility
+
+An Expert's visibility setting drives the default visibility of every Session started from it — so start here.
+
+Experts have two visibility settings:
+
+| Setting | Who can use it |
+|---|---|
+| **Private** | Only you — the Expert is not visible to anyone else |
+| **Organization** | Everyone in your organization — anyone can discover and launch it |
+
+**How to change an Expert's visibility:**
+
+1. Go to **Settings → Experts**
+2. Open the Expert you want to change
+3. Find the **Sharing** / **Visibility** setting
+4. Choose **Private** (while building/testing) or **Organization** (ready to share)
+
+**Sharing with specific teammates (without making it org-wide):**
+
+Keep the Expert set to Private, then use the **Share expert** dialog in the Sharing section to invite specific teammates. You can grant them one of three roles:
+
+| Role | What they can do |
+|---|---|
+| **Viewer** | Read and use the Expert |
+| **Editor** | Change the Expert's configuration |
+| **Owner** | Manage who has access |
+
+> **Tip:** Sessions started from an Organization-level Expert default to Shared, so the conversation is visible to the whole org by default.
+
+---
+
+## Step 2 — Understand Session Visibility
+
+> **Prerequisites:** Before starting a Session, you need at least one Environment set up. Click **New Session** → open the environment dropdown → **Add Environments** to create one. The Default environment works fine for this walkthrough.
 
 Sessions in Cosmos have two visibility states:
 
@@ -63,37 +97,11 @@ The default visibility of a new session is set by the Expert it was started from
 2. Look at the session header — a lock badge means Private
 3. Click **Share** in the session header to open the Share dialog
 4. From the Share dialog:
-   - Search for a teammate and grant them **Viewer** access
+   - Search for a teammate and grant them **Viewer**, **User**, or **Editor** access
    - Copy a shareable link to the session
    - Revoke access from a teammate if needed
 
 > **Note:** Sharing with individual teammates is available to the session's owner.
-
----
-
-## Step 2 — Configure Expert Visibility
-
-You have full control over who can launch your Expert. The four levels are:
-
-| Level | Who can use it |
-|---|---|
-| **Private** | Only you |
-| **Specific teammates** | Named teammates you invite |
-| **Spaces** | Members of a specific Space |
-| **Organization** | Everyone in your organization |
-
-**How to change an Expert's visibility:**
-
-1. Go to **Settings → Experts**
-2. Open the Expert you want to change
-3. Find the **Sharing** / **Visibility** setting
-4. Select the level that fits your use case:
-   - **Private** — experimental or personal Experts you're still building
-   - **Specific teammates** — Experts you want to share with a few people before a wider rollout
-   - **Spaces** — team-specific Experts (a backend team's PR Reviewer, a data team's Query Expert)
-   - **Organization** — shared Experts everyone in the org can launch
-
-> **Tip:** Sessions started from an Organization-level Expert default to Shared, so the conversation is visible to the whole org by default.
 
 ---
 
@@ -104,7 +112,7 @@ Even if a session is not shared org-wide, you can give individual teammates view
 1. Open the session
 2. Click **Share** in the session header
 3. Search for the teammate by name or email
-4. Grant **Viewer** access
+4. Grant **Viewer** (read only), **User** (read + contribute), or **Editor** (contribute + change settings) access
 5. Copy the link and send it — the teammate can open the session in their browser
 6. To remove access, return to the Share dialog and revoke
 
